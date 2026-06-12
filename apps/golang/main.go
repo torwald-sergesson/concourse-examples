@@ -7,6 +7,7 @@ import (
 	"strconv"
 )
 
+// AddSix adds 6
 func AddSix(i float64) float64 {
 	return i + 6
 }
